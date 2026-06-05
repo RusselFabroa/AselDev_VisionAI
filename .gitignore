@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.*
+
+# ASP.NET
+appsettings.Development.json
+appsettings.Local.json
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.sqlite
+
+# AI Models
+models/
+*.gguf
+
+*_wpftmp.csproj
